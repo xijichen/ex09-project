@@ -3,11 +3,16 @@
 layout: default
 ---
 
-# This is a big header
+# EX09: Data Analysis for Continuous Improvement
 
-<!-- This is a comment. Below, you'll see code for inserting an image. To make this image appear, update <custom-path>. To add an image, save it inside the imgs folder of this repository. -->
-<img src="<custom-path>/static/imgs/logo.png" alt="Image of Comp110 rainbow logo. "  width="500"/>
+## My Idea
+I analyzed the relationship between quiz effectiveness and student understanding.
 
-## This is a small header
+## Summary of Analysis
+I combined the survey data and explored how quiz effectiveness relates to student understanding.
 
-This is basic paragraph text.
+## Results
+Students who rated quizzes as more effective also reported higher levels of understanding.
+
+## Conclusion
+Improving quiz design may help improve student learning outcomes.
