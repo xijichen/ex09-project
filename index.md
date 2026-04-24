@@ -7,23 +7,23 @@ layout: default
 
 ## My Idea
 
-I analyzed whether students who rate quiz preparation as more effective also report stronger understanding of course material. My goal was to see whether improving quiz effectiveness could be a meaningful way to improve student learning in COMP110.
+We analyzed whether students who rate quiz preparation as more effective also report stronger understanding of course material. Our goal was to see whether improving quiz effectiveness could be a meaningful way to improve student learning in COMP110.
 
 ---
 
 ## Summary of Analysis
 
-To investigate this idea, I combined the two survey datasets and focused on the `qz_effective` and `understanding` columns.
+To investigate this idea, we combined the two survey datasets and focused on the `qz_effective` and `understanding` columns.
 
-First, I cleaned the data by removing empty responses and converting remaining values into integers.
+First, we cleaned the data by removing empty responses and converting remaining values into integers.
 
-Then, I created three visualizations:
+Then, we created three visualizations:
 
 1. A bar chart comparing average quiz effectiveness and average understanding ratings  
 2. A count plot showing how quiz effectiveness ratings are distributed  
 3. A boxplot showing the relationship between quiz effectiveness and understanding  
 
-These graphs helped me identify patterns in how students perceive quizzes and learning.
+These graphs helped us identify patterns in how students perceive quizzes and learning.
 
 ---
 
@@ -51,7 +51,7 @@ Most importantly, the boxplot suggests a positive relationship between quiz effe
 
 The data suggests that quiz effectiveness is positively related to student understanding. Students who rated quizzes as more effective also reported higher levels of understanding.
 
-This supports my idea that improving quiz design may help students learn course material more effectively.
+This supports our idea that improving quiz design may help students learn course material more effectively.
 
 However, this analysis does not prove that quizzes directly cause higher understanding. Other factors such as course difficulty, study habits, and prior experience may also influence student learning.
 
